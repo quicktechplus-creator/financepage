@@ -1,0 +1,12 @@
+.git
+.env
+.env.*
+data/
+node_modules/
+tests/
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+coverage/

@@ -1,0 +1,24 @@
+{
+  "name": "ledgerly",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Personal finance dashboard with robust bank CSV import, auto-categorization, and cashflow charts.",
+  "type": "module",
+  "engines": {
+    "node": ">=24.0.0"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "seed:demo": "node scripts/seed-demo.js",
+    "test": "node --test \"tests/*.test.js\""
+  },
+  "keywords": [
+    "personal-finance",
+    "csv-import",
+    "dashboard",
+    "sqlite",
+    "nodejs"
+  ],
+  "license": "MIT"
+}

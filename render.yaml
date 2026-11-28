@@ -1,0 +1,27 @@
+services:
+  - type: web
+    name: ledgerly
+    runtime: docker
+    plan: free
+    region: oregon
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: HOST
+        value: 0.0.0.0
+      - key: DATA_DIR
+        value: /app/data
+      - key: DEMO_MODE
+        value: "true"
+      - key: DEMO_EMAIL
+        value: demo@ledgerly.app
+      - key: DEMO_PASSWORD
+        generateValue: true
+      - key: SESSION_DAYS
+        value: "30"
+      - key: SECURE_COOKIES
+        value: "true"
+      - key: GITHUB_URL
+        value: https://github.com/your-username/ledgerly

@@ -1,0 +1,22 @@
+# Runtime data (SQLite database, uploaded drafts)
+data/*
+!data/.gitkeep
+
+# Local environment
+.env
+.env.*
+!.env.example
+
+# Node
+node_modules/
+npm-debug.log*
+*.log
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Test output
+coverage/
