@@ -1,6 +1,6 @@
 # Ledgerly — Personal Finance Dashboard with CSV Import
 
-> **Live demo:** _pending deployment — follow [Deploy](#deploy) and replace this line with the public URL._ While running locally, the one-click demo is at <http://localhost:3000/demo>.
+> **Live demo:** <https://ledgerly-1osr.onrender.com> — click **Try the demo** on the landing page. On Render's free plan the first request may take a few seconds to wake the service. Locally, the same one-click demo is at <http://localhost:3000/demo>.
 
 A self-hosted web app that turns messy bank CSV exports into a clean ledger, automatic categories, and cashflow charts. Upload a statement, review the detected columns, and the dashboard fills itself in.
 
@@ -193,11 +193,11 @@ The app binds to `0.0.0.0:$PORT`, so it works on Fly.io, Railway, Cloud Run, VPS
 
 ### Publishing this repository
 
-This folder is already an independent git repository. Add your GitHub remote and push:
+This folder is an independent git repository, published at <https://github.com/quicktechplus-creator/financepage>. To push your own fork:
 
 ```bash
 cd finance
-git remote add origin https://github.com/<your-username>/ledgerly.git
+git remote add origin https://github.com/<your-username>/<your-repo>.git
 git branch -M main
 git push -u origin main
 ```

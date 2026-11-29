@@ -24,4 +24,4 @@ services:
       - key: SECURE_COOKIES
         value: "true"
       - key: GITHUB_URL
-        value: https://github.com/your-username/ledgerly
+        value: https://github.com/quicktechplus-creator/financepage
