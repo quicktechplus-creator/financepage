@@ -172,7 +172,7 @@ Health check: `GET /healthz` returns `{ "status": "ok", ... }`.
 1. Push this repository to GitHub.
 2. In Render, choose **Blueprint** and point it at `render.yaml`.
 3. Set `GITHUB_URL` to your repository URL and a strong `DEMO_PASSWORD`.
-4. Deploy, then replace the **Live demo** link at the top of this README with the Render URL.
+4. The live demo above already uses this blueprint. For your own instance, deploy it and update the **Live demo** link in your fork.
 
 The blueprint uses Docker, exposes `$PORT`, and enables `/healthz`. Render's free plan has an ephemeral filesystem; attach a persistent disk (or upgrade the plan) if you want registrations to survive restarts.
 
