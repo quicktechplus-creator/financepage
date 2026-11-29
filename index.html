@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Opening Ledgerly…</title>
+  <meta http-equiv="refresh" content="0; url=http://localhost:3000/">
+</head>
+<body>
+  <p>Opening Ledgerly…</p>
+  <p>
+    If you are not redirected, open the
+    <a href="http://localhost:3000/">local app</a>
+    or the <a href="https://ledgerly-1osr.onrender.com">live demo</a>.
+  </p>
+  <script>
+    const isLocal = ['localhost', '127.0.0.1', '::1'].includes(location.hostname);
+    const target = isLocal ? `${location.protocol}//${location.hostname}:3000/` : 'https://ledgerly-1osr.onrender.com';
+    location.replace(target);
+  </script>
+</body>
+</html>

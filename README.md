@@ -48,6 +48,8 @@ npm start
 
 Open <http://localhost:3000>. Register an account, or enter the one-click demo.
 
+> **Using Apache / `htdocs`?** `finance/` is a Node app, not a PHP site, so opening `file:///…/finance/` or `http://localhost/finance/` directly would only show files. The included `index.html` redirects that URL to the Node server at port 3000. Keep `npm start` running, then visit `http://localhost/finance/`. If you open the folder as a `file://` path, use <http://localhost:3000> instead — browsers cannot run Node apps from local files.
+
 For local development with auto-reload:
 
 ```bash
