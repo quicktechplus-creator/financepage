@@ -42,13 +42,13 @@ Users upload a bank CSV, Ledgerly parses and normalizes it, guesses categories f
 Requires **Node.js 24 or newer**. There is nothing to install — the app uses only Node built-ins, including `node:sqlite`.
 
 ```bash
-cd finance
+cd finance/dashboard
 npm start
 ```
 
 Open <http://localhost:3000>. Register an account, or enter the one-click demo.
 
-> **Using Apache / `htdocs`?** `finance/` is a Node app, not a PHP site, so opening `file:///…/finance/` or `http://localhost/finance/` directly would only show files. The included `index.html` redirects that URL to the Node server at port 3000. Keep `npm start` running, then visit `http://localhost/finance/`. If you open the folder as a `file://` path, use <http://localhost:3000> instead — browsers cannot run Node apps from local files.
+> **Using Apache / `htdocs`?** The legacy PHP site is the front door at `http://localhost/finance/`, and Ledgerly lives in `finance/dashboard/`. The dashboard's `index.html` redirects `http://localhost/finance/dashboard/` to the Node server at port 3000. Keep `npm start` running in `finance/dashboard/`, then click **Open Ledgerly dashboard** on the legacy finance page. If you open a folder as a `file://` path, use <http://localhost:3000> instead — browsers cannot run Node apps from local files.
 
 For local development with auto-reload:
 
@@ -198,7 +198,7 @@ The app binds to `0.0.0.0:$PORT`, so it works on Fly.io, Railway, Cloud Run, VPS
 This folder is an independent git repository, published at <https://github.com/quicktechplus-creator/financepage>. To push your own fork:
 
 ```bash
-cd finance
+cd finance/dashboard
 git remote add origin https://github.com/<your-username>/<your-repo>.git
 git branch -M main
 git push -u origin main
